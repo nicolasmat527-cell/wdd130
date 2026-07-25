@@ -132,6 +132,29 @@ h2 {
     padding: 10px;
 }
 
+.history-container {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    gap: 10px;
+    align-items: center;
+    margin-top: 20px;
+    text-align: justify;
+}
+
+.history-container img {
+    width: auto;
+    height: 350px;
+    margin-top: 10px;
+    display: block;
+}
+
+.history-container p {
+    margin: 0;
+    line-height: 1.4;
+    text-align: justify;
+
+}
+
 .gallery {
     display: flex;
     margin: 20px;
