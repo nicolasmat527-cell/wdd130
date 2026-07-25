@@ -1,7 +1,8 @@
 :root {
-    --primary-color: #329EEA;
+    --primary-color: navy;
     --secondary-color: #E29318;
     --accent1-color: #0E2C6A;
+    /* #observation */
     --accent2-color: #C7F6FE;
     --heading-font: "Times New Roman", "Georgia", serif;
     --body-font: Arial, Helvetica, sans-serif;
@@ -53,7 +54,7 @@ header img {
 
 .navigation a {
     display: block;
-    color: navy;
+    color: var(--primary-color);
     padding: 20px;
     margin-left: 40px;
     text-decoration: none;
