@@ -1,0 +1,29 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table {
+    /* Join all the cells without blank spaces */
+    border-collapse: collapse;
+    border: 2px solid rgb(140 140 140);
+    /* Maintain the spaces between all the text in each cell */
+    letter-spacing: 1px;
+    background-color: white;
+}
+
+th,
+td {
+    border: 1px solid rgb(150 150 150);
+    /* Spaces into the cells for all the text content */
+    padding: 8px 12px;
+    text-align: center;
+}
+
+thead tr,
+tfoot tr {
+    background-color: rgb(0 0 0);
+    color: white;
+    font-weight: 700;
+}
