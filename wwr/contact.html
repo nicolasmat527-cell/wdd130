@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Us Page</title>
+    <meta name="description" content="This page requests information about the user and give an
+    overview of the company's staff">
+    <meta name="author" content="Nicolas Mateo Calderon Mita">
+    <link rel="stylesheet" href="styles/rafting.css">
+</head>
+
+<body>
+    <header>
+        <img src="images/logo.jpg" alt="Company Logo">
+        <!-- ul>li*4>a this multiply de li and adds a-->
+        <nav>
+            <ul class="navigation">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="trips.html">Trips</a></li>
+                <li><a href="contact.html">Contact Us</a></li>
+            </ul>
+        </nav>
+    </header>
+    <main>
+        <div class="contact-container">
+            <h1>Vertigo River Expeditions</h1>
+            <address>
+                <p>123 Main River Street</p>
+                <p>Kolob, California</p>
+                <p><a href="tel:+19999999999">+1 999 999 9999</a></p>
+                <p> <a href="mailto:info@vertigoriver.com">info@vertigoriver.com</a></p>
+            </address>
+        </div>
+        <section class="get-in-touch">
+            <div class="map">
+                <iframe
+                  src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d56927.43693454402!2d-113.11221693864739!3d37.39488246882728!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x80ca91afad231a8f%3A0xec6734a36c88eb1f!2sKolob%20Canyons!5e0!3m2!1sen!2sbo!4v1785618932245!5m2!1sen!2sbo"
+                  width="400" height="450" style="border:0;" allowfullscreen="" loading="lazy"
+                  referrerpolicy="strict-origin-when-cross-origin"></iframe>
+            </div>
+
+            <form>
+                <div class="form-row">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" placeholder="Full Name" required>
+                </div>
+
+                <div class="form-row">
+                    <label for="useremail">Email</label>
+                    <input type="email" id="useremail" name="useremail" placeholder="user@mail"
+                      required>
+                </div>
+
+                <fieldset class="radio-fieldset">
+                    <legend>Message Purpose</legend>
+                    <div class="radio-options">
+                        <div>
+                            <input type="radio" id="general-inquiry" name="purpose" checked>
+                            <label for="general-inquiry">General Inquiry</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="reservation-question" name="purpose">
+                            <label for="reservation-question">Reservation Question</label>
+                        </div>
+                        <div>
+                            <input type="radio" id="website-suggestion" name="purpose">
+                            <label for="website-suggestion">Website Suggestion</label>
+                        </div>
+                    </div>
+                </fieldset>
+
+                <div class="form-group block">
+                    <label for="message">Message</label>
+                    <textarea name="message" id="message" rows="4"
+                      placeholder="Type here"></textarea>
+                </div>
+
+                <div class="checkbox-group">
+                    <input type="checkbox" id="newsletter" name="newsletter">
+                    <label for="newsletter">Please subscribe me to the monthly newsletter</label>
+                </div>
+
+                <button type="submit">Get in Touch!</button>
+            </form>
+        </section>
+
+        <section>
+            <h2>We Are Here to Serve You</h2>
+            <div class="crew">
+                <figure>
+                    <img src="images/profile-logistics-manager.jpg" alt="Logistics Manager"
+                      width="150">
+                    <figcaption>Mathew Silva</figcaption>
+                    <figcaption class="position">Logistics Manager</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/profile-head-river-guide.jpg" alt="Head River Guide"
+                      width="150">
+                    <figcaption>Lucas Vance</figcaption>
+                    <figcaption class="position">Head River Guide</figcaption>
+                </figure>
+                <figure>
+                    <img src="images/profile-community-manager.jpg" alt="Community Manager"
+                      width="150">
+                    <figcaption>Elena Rostova</figcaption>
+                    <figcaption class="position">Community Manager</figcaption>
+                </figure>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>© 2026 Vertigo River Expeditions. Nicolas Mateo Calderon Mita</p>
+        <nav class="socialmedia">
+            <a href="https://facebook.com">
+                <img src="images/facebook-logo.png" alt="Facebook Icon" width="50">
+            </a>
+            <a href="https://www.whatsapp.com">
+                <img src="images/whatsapp-logo.png" alt="WhatsApp Icon" width="50">
+            </a>
+            <a href="https://linkedin.com">
+                <img src="images/linkedin-logo.png" alt="Linkedin Icon" width="50">
+            </a>
+        </nav>
+    </footer>
+</body>
+
+</html>
