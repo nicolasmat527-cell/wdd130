@@ -305,6 +305,11 @@ button[type="submit"]:hover {
     text-align: center;
 }
 
+.crew figure p {
+    margin-top: 0.5px;
+    margin-bottom: 0.5px;
+}
+
 .position {
     font-size: smaller;
     font-weight: 600;
