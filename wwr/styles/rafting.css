@@ -485,3 +485,37 @@ h3 {
     font-size: 0.9rem;
     margin: 0;
 }
+
+.trips-table {
+    padding: 2rem;
+}
+
+table {
+    border-collapse: collapse;
+    border: 2px solid rgb(140 140 140);
+    font-family: var(--body-font);
+    font-size: 1rem;
+    letter-spacing: 1px;
+    margin: 0 auto;
+    width: 80%;
+    max-width: 800px;
+    border-collapse: collapse;
+}
+
+th,
+td {
+    border: var(--border-style);
+    padding: 8px 10px;
+    text-align: center;
+}
+
+thead th,
+tfoot tr {
+    background-color: var(--accent2-color);
+    color: var(--accent1-color);
+    font-weight: 700;
+}
+
+.special-offer {
+    background-color: var(--secondary-color);
+}
